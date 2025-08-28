@@ -1,0 +1,10 @@
+# Rust/Cargo build artifacts
+/target/
+**/Cargo.lock
+
+# wasm-pack build artifacts
+/pkg/
+
+# IDE/Editor specific files
+.vscode/
+.idea/
