@@ -3,11 +3,11 @@
 
 [![npm version](https://badge.fury.io/js/ja-type-engine.svg)](https://badge.fury.io/js/ja-type-engine)
 
-`ja-type-engine`は、日本語のかな文字列をローマ字に変換し、タイピングアプリケーションのコアロジックを提供するWebAssemblyライブラリです。Rustで書かれており、高速なパフォーマンスを実現します。
+`ja-type-engine`は、日本語のかな文字列をローマ字に変換し、タイピングアプリケーションのコアロジックを提供するWebAssemblyライブラリです。Rustで書かれており、高速なパフォーマンスを実現します。たぶん。
 
 ## ✨ 特徴
 
-- **高速な変換**: RustとWebAssemblyにより、かな→ローマ字変換をネイティブに近い速度で実行します。
+- **高速な変換**: RustとWebAssemblyにより、かな→ローマ字変換をネイティブに近い速度で実行します。たぶん。
 - **豊富なローマ字対応**: 「っ」や「ん」の文脈に応じた変換はもちろん、「てぃ」(`thi`)や「ふぁ」(`fa`)のような特殊な入力にも対応しています。
 - **シンプルなAPI**: JavaScriptから直感的に使えるシンプルなAPIを提供します。
 - **軽量**: パッケージサイズが小さく、Webフロントエンドでの利用に最適です。
@@ -28,6 +28,7 @@ pnpm install ja-type-engine
 
 Viteなどのモダンなフロントエンド環境で簡単に利用できます。
 
+example
 ```javascript
 import { Word,kanaToRoman } from 'ja-type-engine';
 
@@ -54,6 +55,7 @@ function main() {
 main();
 ```
 
+vite.config.js
 ```javascript:vite.config.js
 import { defineConfig } from 'vite';
 import wasm from "vite-plugin-wasm";
